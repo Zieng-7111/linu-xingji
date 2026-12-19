@@ -1,0 +1,258 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>狸奴行记 · 王子恒｜中国古代猫题材艺术的实证与文化流变</title>
+<style>
+:root{--red:#a52e22;--ink:#1d2c2c;--milk:#faf8f2;--gold:#fac886;--serif:"STZhongsong","Songti SC","Noto Serif CJK SC",SimSun,serif;--hand:"STXingkai","STKaiti","Kaiti SC","KaiTi",serif;--sans:"Microsoft YaHei","PingFang SC",sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#101414;font-family:var(--serif);display:grid;place-items:center;height:100dvh;overflow:hidden}
+button,input{font:inherit;cursor:pointer;color:inherit}button{border:0;background:none;padding:0}button:focus-visible,input:focus-visible{outline:2px solid #ebab54;outline-offset:4px}img{display:block;-webkit-user-drag:none;user-select:none}h1,h2,h3,p,figure{margin:0;font-weight:400}main{position:relative;isolation:isolate;width:min(100vw,177.777778dvh);aspect-ratio:16/9;container-type:inline-size;background:#fbfbfa;overflow:hidden;user-select:none;touch-action:manipulation}
+#stage,section,.full,canvas{position:absolute;inset:0;width:100%;height:100%}canvas,.full{pointer-events:none}section{overflow:hidden;animation:arrive .52s cubic-bezier(.24,.75,.32,1);background:var(--paper,#f3f5f3);font-size:1.55cqw}
+@keyframes arrive{from{opacity:.35;transform:translateX(1.25%)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(1.7cqw)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{translate:0 0;rotate:-22deg}35%{translate:3cqw -2.4cqw;rotate:8deg}72%{translate:-1.4cqw -1cqw;rotate:-10deg}}
+@keyframes flutter{0%,100%{transform:scaleX(1)}47%{transform:scaleX(.28)}}
+@keyframes pulse{50%{box-shadow:0 0 0 .55cqw #ffffff55}}
+@keyframes flutterleaf{from{transform:translate(0,0) rotate(0deg)}to{transform:translate(-22cqw,44cqw) rotate(640deg)}}
+@keyframes fall{to{transform:translate(-5cqw,35cqw)}}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.full{object-fit:cover}.ab{position:absolute}.over{position:absolute;z-index:2}.light{color:#fffaf0;--red:#ffc17e;--paper:#191d1e}
+.copy{position:absolute;left:6.2%;top:50%;width:42%;transform:translateY(-50%)}.copy.right{left:53.2%;width:42%}
+.kicker{font:500 1.16cqw/1.6 var(--sans);letter-spacing:.13em;color:var(--red);margin-bottom:1.7cqw}
+h2{font-size:3.35cqw;line-height:1.35;letter-spacing:.03em;text-wrap:balance}h2.minor{font-size:2.74cqw}h3{font-size:2.12cqw;line-height:1.45}p{font-size:1.63cqw;line-height:1.82;letter-spacing:.025em;text-wrap:pretty}p+p{margin-top:1.1cqw}
+small,figcaption{font:1.1cqw/1.65 var(--sans);opacity:.81;letter-spacing:.04em}figcaption{margin-top:.8cqw}
+strong,em{font-weight:400;color:var(--red);font-style:normal}.brush{font-family:var(--hand)}.quote{font-size:2.38cqw;line-height:1.62;margin:2.1cqw 0 1cqw}.copy h2+p,.copy h3+p,.copy small+p{margin-top:1.75cqw}
+.act,.next{display:inline-flex;align-items:center;gap:.8cqw;font:1.22cqw/1.5 var(--sans);letter-spacing:.1em;border-bottom:1px solid currentColor;padding:.5cqw 0;color:var(--red);transition:letter-spacing .35s}
+.act{margin-top:1.4cqw}.act:hover,.next:hover{letter-spacing:.18em}.next{position:absolute;bottom:4.3%;right:4%;z-index:5;border:0;color:inherit;background:var(--paper);padding:.4cqw .8cqw;border-radius:3px}
+.cardless{font-size:1.2cqw;letter-spacing:.1em}.paper{background-color:#f2f4f1}.top{position:absolute;top:7%;left:5.5%;right:8%}.top .kicker{margin:0 0 .5cqw}.top h2{font-size:2.8cqw}
+.art{display:block;position:relative;cursor:zoom-in;overflow:hidden}.art img{width:100%;height:100%;object-fit:contain;transition:transform .9s}.art:hover img{transform:scale(1.035)}.art.fill img{object-fit:cover}
+.cover{background:#b31e11;color:#fff4d6}.cover .mainart{object-fit:cover;width:100%;height:100%;transition:transform .85s ease-out;transform:scale(1.025) translate(var(--mx,0),var(--my,0))}
+.cover h1{font:normal 10.7cqw/1 var(--hand);margin-left:-.45cqw;letter-spacing:-.055em;animation:reveal 1.4s both}
+.cover .name{position:absolute;left:6.5%;top:28.5%;width:51%}.cover .name p{margin-top:2.1cqw;font-size:1.86cqw;letter-spacing:.07em}
+.cover .info{top:9%;left:6.8%;font:1.23cqw var(--sans);letter-spacing:.18em}
+.cover .by{margin-top:1.25cqw;font-size:1.3cqw;letter-spacing:.17em}
+.enter{position:absolute;left:6.8%;bottom:13%;font-size:1.75cqw;letter-spacing:.2em;display:flex;align-items:center;gap:1.7cqw}
+.enter i{width:6.4cqw;height:1px;display:inline-block;background:currentColor;position:relative;transition:width .4s}.enter i:after{content:'';position:absolute;right:0;top:-.32cqw;width:.6cqw;height:.6cqw;border:solid currentColor;border-width:1px 1px 0 0;transform:rotate(45deg)}.enter:hover i{width:9.7cqw}
+.fly{position:absolute;z-index:4;animation:drift 8s ease-in-out infinite;width:6cqw;aspect-ratio:1.25;filter:drop-shadow(0 3px 3px #46160933);transition:top .95s,left .95s}
+.fly svg{display:block;width:100%;height:100%;overflow:visible;animation:flutter 1s ease-in-out infinite}.fly:hover svg{animation-duration:.32s}
+#map{background:#f9f8f5}.house{position:absolute;top:2%;height:74%;display:flex;justify-content:center;align-items:flex-start;gap:1.1cqw;padding-top:.8cqw;z-index:2}
+.house b{display:block;font-size:2.55cqw;line-height:1.45;letter-spacing:.2em;font-weight:400;transition:transform .35s,color .35s}.house:hover b,.house.done b{color:#972f1f;transform:translateY(-.2cqw)}.house small{font-size:1.15cqw;letter-spacing:.09em}.house img{width:7.3cqw;height:6.6cqw;object-fit:contain;animation:rise .6s}
+.petals{pointer-events:none;position:absolute;inset:0;overflow:hidden}.petals i{position:absolute;width:.62cqw;height:.38cqw;background:#c77767;border-radius:100% 5% 100% 12%;opacity:.62;animation:flutterleaf 10s linear infinite}
+#actor{z-index:3}#hint{position:absolute;z-index:4;left:50%;transform:translateX(-50%);bottom:6%;background:#fffffff2;padding:.6em 1.3em;color:#293139;white-space:nowrap;font-size:1.23cqw;pointer-events:none;transition:opacity .5s}
+#home{position:absolute;top:2%;right:2.5%;width:5.25cqw;z-index:7}#home img{width:100%;transition:transform .3s}#home:hover img{transform:translate(-.5cqw,-.2cqw)}#home.pale img{filter:invert(1)}
+#hud{position:absolute;left:50%;bottom:1.5%;transform:translate(-50%,140%);white-space:nowrap;display:flex;align-items:center;padding:.32cqw .8cqw;gap:.12cqw;z-index:9;background:#121b1bf2;color:#fffff5;border:1px solid #ffffff45;border-radius:3cqw;transition:transform .35s;box-shadow:0 9px 40px #0002;font:1.06cqw/1.5 var(--sans)}
+#hud button{padding:.44cqw .76cqw;letter-spacing:.07em}#hud button:hover{color:#ffbf82}#hud button:disabled{opacity:.34}
+main.live #hud,#hud:hover,#hud:focus-visible,#hud:has(:focus-visible){transform:translate(-50%,0)}
+#catmenu{position:absolute;z-index:5;bottom:3.1%;left:2.6%;color:inherit;display:flex;align-items:center;justify-content:center;gap:.6cqw;padding:.65cqw 1cqw;font:1.12cqw var(--sans);border-radius:2cqw;color:#263632;background:#f5f4eddd}
+#catmenu:before{content:"";width:1.15cqw;height:.46cqw;border-top:1.5px solid;border-bottom:1.5px solid}
+#panel{position:absolute;inset:0;z-index:15;background:#11252685;display:flex;justify-content:flex-start;backdrop-filter:blur(6px)}
+#drawer{padding:4cqw;width:51%;height:100%;overflow:auto;background:#f4f5f1;animation:arrive .26s;color:#212e30}
+#drawer h2{font-size:2.8cqw;margin-bottom:1.4cqw}#drawer button.jump{display:block;text-align:left;font-size:1.5cqw;line-height:1.5;padding:.52cqw 0;color:#304449}#drawer button:hover{color:#a53321}#drawer p{font-size:1.55cqw}#drawer .group{font-size:1.2cqw;color:#9f3a29;margin-top:1.6cqw}
+#viewer{position:absolute;z-index:16;inset:0;background:#141d20f9;color:#fffbec;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:arrive .3s}
+#zoomBox{height:83%;width:91%;overflow:hidden;display:grid;place-items:center;touch-action:none}
+#plate{width:100%;height:46cqw;max-height:100%;object-fit:contain;cursor:zoom-in;transform-origin:center}
+#caption{font-size:1.38cqw;text-align:center;line-height:1.6;margin-top:1cqw}
+.x{position:absolute;top:1.1cqw;right:1.5cqw;font:2.5cqw var(--sans);color:white;z-index:20}
+#panel .x{right:51%;color:#363c3c}.tabs{display:flex;gap:2.1cqw;margin:1.8cqw 0}.tabs button,.tab{font:1.4cqw var(--sans);padding:.55cqw 0;border-bottom:2px solid transparent}
+.tabs button.on,.tabs button:hover{border-color:currentColor;color:var(--red)}
+.point{position:absolute;transform:translate(-50%,-50%);background:#a33627;color:#fff;border:1px solid white;width:2.6cqw;height:2.6cqw;font:1.45cqw var(--sans);border-radius:50%;animation:pulse 2.8s infinite}
+.point.on{background:#fff;color:#a33427}.eye{width:100%;height:100%;display:block}
+#lens{position:absolute;pointer-events:none;border:2px solid #fff7e0;border-radius:50%;width:15cqw;height:15cqw;box-shadow:0 0 0 1px #883722,0 7px 28px #0004;transform:translate(-50%,-50%);background-repeat:no-repeat}
+input[type=range]{width:100%;accent-color:var(--red);height:2.15cqw}.essay{animation:rise .6s both}
+.drip{position:absolute;width:1px;height:2.5cqw;top:-3cqw;animation:fall .9s linear infinite;background:linear-gradient(transparent,#d4e0e29f)}
+#gate{perspective:1200px}#gate button{transition:transform 1.55s cubic-bezier(.25,.65,.25,1);background:#f5f5f2;backface-visibility:hidden}#gate.open button:first-of-type{transform:rotateY(-108deg)}#gate.open button:last-of-type{transform:rotateY(108deg)}
+#gate button img{width:100%;height:100%;object-fit:fill}
+#seven{display:grid;grid-template-columns:repeat(7,1fr);gap:.5cqw;margin:1.8cqw 0}
+#seven button{font-size:1.5cqw;color:#e5dbbf;writing-mode:vertical-rl;justify-self:center;letter-spacing:.28em;padding:.95cqw .75cqw;border:1px solid #fff5}
+#seven button.on{background:#a73424;border-color:#bc4c32}
+#rub{font-family:var(--hand);font-size:3.5cqw;color:white;background:#a03024;letter-spacing:.09em;padding:.8cqw .85cqw;writing-mode:vertical-rl;transform:rotate(-5deg);border:3px double #faf2d9;transition:.5s}
+#rub.used{transform:translateY(1cqw) rotate(4deg) scale(.9);box-shadow:0 0 0 .28cqw #a03024}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
+@media(pointer:coarse){#hud{font-size:1.28cqw}#hud button{padding:.75cqw}}
+.house:first-of-type img{clip-path:circle(36% at 49% 48%);transform:scale(1.23)}
+section[data-p="4"]>.full,section[data-p="8"]>.full{filter:grayscale(.8) contrast(1.16) brightness(1.03) hue-rotate(130deg)}
+section[data-p="4"] .copy,section[data-p="8"] .copy{color:#132f33}
+section[data-p="20"] .art{background:#fff8eb;border-radius:50%;width:12cqw!important;height:12cqw!important;margin-left:2.36cqw;box-shadow:0 .4cqw 1cqw #4003;border:.18cqw solid #fff4ce}
+section[data-p="20"] .art img{object-fit:contain}
+section[data-p="20"] .art[data-art="12"] img{object-fit:cover}
+section[data-p="20"] figcaption{background:#8c221aea;color:white;opacity:1;border-radius:2em}
+section[data-p="20"] p:last-child{text-shadow:0 1px 4px #000;font-weight:bold}
+section[data-p="19"] h3{margin-top:1cqw}
+section[data-p="14"] .art img{object-fit:cover;object-position:top right}
+#gate button img{object-fit:contain}
+section[data-p="18"] #gate button{background:#132e30}
+@keyframes unfold{from{clip-path:inset(0 48%)}to{clip-path:inset(0)}}
+section[data-p="13"] #roll{animation:unfold 1s both}
+@keyframes emerge{from{opacity:0;transform:scale(.84)}to{opacity:1;transform:none}}
+section[data-p="20"] .art{animation:emerge .8s both}
+section[data-p="20"] .art:nth-of-type(2){animation-delay:.3s}
+section[data-p="20"] .art:nth-of-type(3){animation-delay:.6s}
+section[data-p="14"] .art[data-art="pair"] img{object-position:center bottom}
+section[data-p="19"] div>img{object-position:center 75%!important}
+section[data-p="20"] p:last-child{background:#7d180fe6;width:44%!important;left:28%!important;line-height:1.72;border-radius:2em}
+button[data-art=disc] img,.house img.disc{clip-path:circle(37% at 49% 47%);transform:scale(1.24)}#roll img{max-width:none}.house img{mix-blend-mode:multiply}.art[data-art="12"]{border-radius:1cqw}#catmenu{background:#ffffffe3;padding:.3em .6em} </style>
+<main id="board"><div id="stage"></div><canvas width="2560" height="1440" id="actor" hidden></canvas><div id="hint" hidden></div>
+<button id="home" aria-label="返回总图" title="返回总图  M"><img alt="小猫"></button>
+<button id="catmenu" title="展览目录与使用说明">目录</button>
+<nav id="hud"><button id="prev">← 后退</button><button id="index">长卷</button><button id="refs">出处</button><button id="speech">讲稿</button><button id="music">开声音</button><button id="fs">全屏</button><button id="next">前进 →</button></nav>
+<aside id="panel" hidden><div id="drawer"></div><button class="x" aria-label="关闭面板">×</button></aside>
+<div id="viewer" hidden><div id="zoomBox"><img id="plate" alt=""></div><p id="caption"></p><button class="x" aria-label="关闭原作">×</button></div>
+</main><script>
+const assets={"4": "4.jpg", "5": "5.jpg", "6": "6.jpg", "7": "7.jpg", "8": "8.jpg", "9": "9.jpg", "10": "10.jpg", "11": "11.jpg", "12": "12.jpg", "pair": "pair.jpg", "hero": "hero.png", "map": "map.png", "cat": "cat.png", "trip": "trip.png", "end": "end.png", "kitten": "kitten.jpg", "plate": "plate.jpg", "full": "full.jpg", "left": "left.png", "right": "right.png", "field": "field.png", "night": "night.png", "fish": "fish.png", "pillow": "pillow.png", "ceramic": "ceramic.png"},notes=[["开场", 14, "各位老师好，我是王子恒。今天汇报的论文是《中国古代猫题材艺术的实证与文化流变》。"], ["引言　请泥猫的缘由", 27, "请看这只清代泥猫。它的眉毛竖着，眼睛瞪得很圆。蚕农把它请进蚕室吓鼠，但蚕书自己就说，久则不灵。既然知道效用有限，为什么还要做、还要请？我用中国艺术实证学的多重互证法，把造型、文献和使用场合放在一起看。"], ["长卷初展", 15, "全文分为三章。我用谷仓、书斋和蚕室来串起三个时期。先从谷仓说起，看看一只捕鼠的猫为什么值得人以礼相迎。"], ["报德伦理", 22, "《诗经》把猫和熊、罴、虎并列。《礼记》却专门解释人为什么要祭猫。这里我最看重的是“使之必报之”。人受了动物的帮助，也应有所回报。猫捕田鼠的实用价值，就这样有了礼仪上的意义。"], ["器用与气韵", 25, "请看漆盘正中。“君幸食”是请您用餐。狸猫细长的尾巴顺着云纹走，盘面也跟着流动起来。这是我从造型中读出的气韵。把擅长捕鼠的动物画在食器里，或许也有护粮安食的用意。这个解释来自文献和器物的对读，还不能当成漆工的自述。"], ["汉唐文化接纳", 22, "古书里的猫未必都指今天的家猫，单凭纹样也难以鉴定物种。我关注的是，外来家猫进入中国后，人们沿用旧称接纳它。晚唐段成式把猫眼一天中的变化记得很细，甚至记下了看猫洗脸猜客来的俗话。"], ["转入书斋", 10, "漆盘让我们看到，捕鼠的功用可以进入日常器物。再到书斋，看这种关系怎样变成了相伴。"], ["聘猫入家", 20, "黄庭坚说“买鱼穿柳聘衔蝉”，陆游则裹盐迎猫。一个聘字，把猫写成了值得备礼相请的客人。它仍然捉鼠，守护的东西却从田里的庄稼换成了书房里的藏书。这就是论文所说的化礼入俗。"], ["画院写生", 20, "宋人常能留住一只猫将动未动的瞬间。请看李迪笔下微屈的前爪，再看它的目光，已经追到了画外。右边的白猫仰着头，幼猫在花下玩耍。论文里说的格物精神，落在画上就是这样耐心地观察。"], ["民窑造物", 20, "换到窑场，工匠注意的是猫伏下去之后，背部怎么弯。顺着这个弧度就能做出一个枕面。杨万里写“猫枕桃笙苦竹床”，又让这件瓷器回到消暑的场景。画院和民窑，都从观察日常生活中得到了灵感。"], ["观猫修心", 23, "刚才陆游写的是猫替人护书。这里，他写“我与狸奴不出门”。同题第二首还有一句“尚思为国戍轮台”。两首放在一起，这个“与”字就格外动人。诗人仍有家国之忧，猫却能陪他安静地坐一会儿。这是我理解的观猫修心。"], ["转入明清", 11, "猫枕留下了人和猫朝夕相处的痕迹。到了明清，养猫的人、画猫的人和塑猫的人，借同一种形象寄托了不同的心愿。"], ["宫廷祈愿", 18, "为什么借猫祈愿？先看宫廷。明代宫里有猫儿房，专人养猫。刘若愚记录了一种说法，皇室借生灵繁衍寄托子嗣绵延的愿望。这个说法只能帮助理解宫廷风尚。"], ["遗民风骨", 20, "左边是明宣宗画的双猫，花木把它们围在一起。再看朱耷，花丛变成孤石，两只变成一只，猫闭着眼睛，背几乎和石头连在一起。结合朱耷的遗民身份，我把这份孤峭读作画家对自己处境的表达。"], ["猫蝶祝寿", 24, "这一节我比较两种保存文化记忆的办法。黄汉编《猫苑》，分七门考辨名物、整理典故。再看虚谷的画，猫蝶谐音耄耋，两种形象就讲清了祝寿的心愿。这种图式也从纸绢走到了瓷器、玉佩和刺绣上。"], ["清人读宋画", 24, "寓意多起来，原先的捕鼠之功消失了吗？这是我准备答辩时补看的完整册页。右边是刚才李迪画的幼猫。六百四十年后，嘉庆帝在左边写下“捕鼠功常著，迎猫礼夙循”。这说明清代观者仍能从宋画里读出迎猫古礼，不能倒推李迪当年怎样构思。"], ["蚕书与泥塑", 25, "现在回到开头的泥猫。蚕书说，没有真猫就放泥猫吓鼠，又明说“久则不灵”。在杭州半山，蚕农清明去庙会请回双面泥猫。无锡惠山的匠人则把眉毛立起来，眼睛瞪圆，还插上胡须。人们知道效果有限，仍想让它看起来随时能扑鼠。"], ["从蓄势到衔鼠", 20, "请从左边泥猫的眼睛，看到右边两幅门画里猫的嘴。泥猫还在等待，门画已经把老鼠捉住了。同一种愿望，泥塑做出了它的威势，桃花坞的画工则把蚕农盼望的结果直接画了出来。"], ["变易与不易", 26, "这就能回答开头了。泥猫久则不灵，蚕农请回家的，还有对这一季收成的盼望。岁末迎猫，酬谢已经守住的田谷。清明请猫，祈盼将来的蚕收。两者都回应了鼠害和生计问题，至于习俗是否直接相传，还需地方志和蚕书补证。"], ["合卷", 29, "最后看这三件作品。漆盘把护谷之功带到席间，猫枕把朝夕相伴的姿态留在日用器物里，泥猫把一季平安的心愿留在蚕室。这三层意义可以同时存在。猫的艺术形态一直在变，人与生灵相依、珍惜生计的愿望却延续了下来。谢谢各位老师。"]];
+assets.disc=assets.plate;const $=id=>document.getElementById(id),board=$('board'),viewer=$('viewer'),can=$('actor'),ctx=can.getContext('2d'),panel=$('panel'),stage=$('stage');
+const start=[4,8,13],end=[6,11,19],houses=['谷仓','书斋','蚕室'],chap=['礼俗之源','雅俗之境','符号之变'],eras=['先秦至汉唐','两宋','明清'],items=['漆盘与报德','猫枕与相伴','泥猫与祈愿'],entrances=[164,614,1101],back=[],future=[];
+let page=1,done=0,chapter=-1,timer,ht,serial=0,showHint=true,sound=false,audio,noise,drag=null,zoom=1;
+let X=133,Y=628,goal=133,aimY=628,v=0,dir=1,phase=0,idle=0,land=0,level=-1,jump=null,wait=0,hover=-1,ignore=0;
+const clamp=(x,l,h)=>Math.max(l,Math.min(x,h)),mix=(a,b,u)=>a+(b-a)*u;
+const ledges=[[59,236,352,347],[97,231,281,277],[416,752,324,323],[500,703,248,248],[987,1172,373,302],[1059,1135,246,247]];
+function height(l,x){if(l<0)return 628;let [a,b,y,z]=ledges[l];return mix(y,z,clamp((x-a)/(b-a),0,1))}
+function pick(x,y){
+ if(y>464)return -1;
+ let j=x<349?0:x<897?1:2;
+ if(y<265)return j*2+1;
+ return j*2;
+}
+function park(x,l=-1){X=goal=x;level=l;Y=aimY=height(l,x);v=0;idle=0;jump=null;land=0;ignore=performance.now()+360}
+function move(dt,now){
+ let target=pick(goal,aimY),tx=target<0?goal:clamp(goal,ledges[target][0],ledges[target][1]);
+ if(jump){
+ let j=jump,u=clamp((now-j.t)/j.d,0,1);
+ if(u<.15)return;
+ let f=(u-.15)/.85;X=mix(j.x,j.ex,f);Y=mix(j.y,j.ey,f)-4*j.h*f*(1-f);
+ if(u>=1){level=j.l;land=1;jump=null;wait=now+120;idle=0}
+ return;
+ }
+ land=Math.max(0,land-dt*4);
+ if(target!==level){
+ let near=target<0||level>=0||Math.abs(X-tx)<108;
+ if(near&&now>wait){
+ let l=target;
+ if(level<0&&l%2===1)l--;
+ if(level>=0&&target>=0&&Math.abs(X-tx)>530)l=-1;
+ let ex=l<0?X+clamp(tx-X,-182,182):clamp(tx,ledges[l][0],ledges[l][1]);
+ let ey=height(l,ex),dx=ex-X;
+ if(Math.abs(dx)>9)dir=Math.sign(dx);
+ jump={x:X,y:Y,ex,ey,l,t:now,d:clamp(380+Math.abs(dx)*.58+Math.abs(ey-Y)*.9,460,850),h:Math.max(67,Math.abs(ey-Y)*.41+34)};
+ v=0;return
+ }
+ if(near)return;
+ }
+ let d=tx-X,desired=Math.sign(d)*Math.min(417,Math.sqrt(3350*Math.abs(d)),Math.abs(d)*11);
+ v+=clamp(desired-v,-1750*dt,1550*dt);
+ if(Math.abs(v)>12)dir=Math.sign(v);
+ X+=v*dt;if(level>=0)X=clamp(X,ledges[level][0],ledges[level][1]);
+ Y=height(level,X);phase+=Math.abs(v)*dt*.070;idle=Math.abs(d)<4?idle+dt:0
+}
+function shape(d,color){ctx.fillStyle=color;ctx.fill(new Path2D(d))}
+function line(d,color,width){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke(new Path2D(d))}
+function oval(x,y,rx,ry,c,a=0){ctx.fillStyle=c;ctx.beginPath();ctx.ellipse(x,y,rx,ry,a,0,Math.PI*2);ctx.fill()}
+function paint(now){
+ let t=now/1000,k=clamp(Math.abs(v)/180,0,1),p=jump?clamp((now-jump.t)/jump.d,0,1):0,air=jump?Math.sin(Math.PI*Math.max(0,(p-.15)/.85)):0;
+ let dip=(jump&&p<.15?Math.sin(p/.15*Math.PI):0)+land, sit=jump?0:clamp((idle-1.25)*2,0,1);
+ let bounce=Math.sin(phase*2)*1.7*k+1.15*Math.sin(t*3)+dip*9;
+ let black='#1d2026',dark='#101418',shine='#373c45';
+ ctx.setTransform(2,0,0,2,0,0);ctx.clearRect(0,0,1280,720);
+ ctx.save();ctx.translate(X,Y);ctx.scale(dir,1);
+ if(!jump)oval(0,0,49,4,'#15191d33');
+ ctx.rotate(jump?(p-.59)*.88*air:0);
+ ctx.scale(1+.18*air,1-.11*air);
+ const hip= -43+bounce+sit*17,back= -50+bounce-sit*10;
+ let wag=6*Math.sin(t*2.1),tailTop=-100+wag+sit*99+k*22+air*50;
+ const tail='M-31 '+hip+' C-66 '+(hip-3)+' '+(-55-16*k)+' '+(tailTop+15)+' '+(-69-13*k)+' '+(tailTop+9)+' Q'+(-88-9*k)+' '+(tailTop-5)+' '+(-86+wag*.55)+' '+(tailTop+13);
+ if(sit<.75)line(tail,black,7.5);
+ else line('M-23 -16 C-42 -2 -56 -2 -68 -5 Q-81 -6 -88 '+(-9+wag),black,8);
+ function leg(side,hind){
+ let a=phase+side*Math.PI+(hind?1.32:0),swing=18*Math.cos(a)*k,up=12*k*Math.max(0,-Math.sin(a)),root=hind?-26:23,ry=hind?hip:back;
+ let x=root+swing+air*(hind?-25:27)+(hind?10*sit:0),y=-4-up-(side?3:0)-air*(hind?26:22);
+ let knee=root+(hind?10:-5)+swing*.47+air*(hind?-7:10),ky=(ry+y)*.5-2*up*.18;
+ let c=side?dark:black;
+ line('M'+root+' '+ry+' Q'+(knee+(hind?7:-6))+' '+(ry+12)+' '+knee+' '+ky,c,hind?16:12);
+ line('M'+knee+' '+ky+' Q'+(x-(hind?8:1))+' '+(y-13)+' '+x+' '+y,c,7.6);
+ oval(x+2.7,y,6.6,3.7,c)
+ }
+ leg(1,true);leg(1,false);
+ shape('M-43 '+(hip+1)+' Q-43 '+(hip-20)+' -24 '+(hip-21)+' Q3 '+(back-16)+' 29 '+(back-19)+' Q45 '+(back-28)+' 39 '+(back+4)+' Q37 '+(back+18)+' 17 '+(back+17)+' Q-4 '+(back+16)+' -20 '+(hip+14)+' Q-42 '+(hip+19)+' -43 '+(hip+1),black);
+ oval(-27,hip+4,17,18,black,-.3);leg(0,true);leg(0,false);
+ line('M-34 '+(hip-12)+' Q-23 '+(hip-22)+' 9 '+(back-15),shine,2);
+ if(sit>0){
+ ctx.save();ctx.globalAlpha=sit;
+ shape('M-43 -22 C-44 -47 -14 -61 4 -75 Q16 -84 34 -75 Q40 -53 28 -28 L25 -6 L18 -6 L12 -32 C3 -24 -5 -15 -16 -9 Q-41 -4 -43 -22',black);
+ oval(-21,-23,22,21,black);oval(-10,-5,16,5,black);
+ line('M-32 -19 Q-30 -41 -11 -32 Q-4 -28 -7 -19',shine,1.5);
+ ctx.restore()
+ }
+ let hx=37-12*sit,hy=back-18+4*k-3*Math.sin(t*1.6);
+ line('M24 '+back+' L'+hx+' '+hy,black,28);
+ ctx.translate(hx,hy);ctx.rotate(clamp((aimY-Y+62)/650,-.26,.22)+k*.1);
+ line('M-14 7 Q-2 14 9 14','#bb4231',3.5);oval(6,17,2.6,3.2,'#dba74c');
+ shape('M-17 2 Q-19 -6 -15 -11 L-17 -26 Q-10 -23 -5 -17 L4 -17 L13 -25 L12 -11 Q17 -5 17 -2 L22 2 Q20 6 14 7 Q10 15 0 12 Q-14 11 -17 2',black);
+ shape('M-14 -21 L-7 -15 L-13 -12Z','#855852');
+ oval(10,-4,3.2,Math.sin(t*1.82)>.994?.35:2.5,'#edbb5f',-.3);oval(11,-4,1,2,dark);
+ for(let m=0;m<3;m++)line('M13 4 Q22 '+(m*3)+' 30 '+(m*5-1),'#34343a',.65);
+ ctx.restore()
+}
+let last=0;
+function tick(now){let dt=Math.min(.035,(now-last)/1000);last=now;if(page===0&&viewer.hidden&&panel.hidden){move(dt,now);paint(now)}requestAnimationFrame(tick)}
+requestAnimationFrame(tick);
+const titles=['','','','','（一）先秦之报德伦理','（二）汉代之器用与气韵','（三）汉唐之文化包容','','（一）聘猫','（二）猫图像的雅俗共繁','（二）猫图像的雅俗共繁','（三）观猫修心','','（一）宫廷生机祈愿与遗民冷眼风骨','（一）宫廷生机祈愿与遗民冷眼风骨','（二）《猫苑》考据与“耄耋”符号普及','（二）《猫苑》考据与“耄耋”符号普及','（三）明清“蚕猫”呼应先秦“迎猫”','（三）明清“蚕猫”呼应先秦“迎猫”','结语　变易与不易'];
+const names={pair:'明宣宗《花下狸奴图》局部',4:'宋人《蜀葵游猫图》',5:'白釉褐彩猫形枕',6:'磁州窑白釉黑彩瓷猫',7:'明宣宗《花下狸奴图》',8:'明宣宗《五狸奴图》',9:'朱耷《猫石图》局部',10:'虚谷《蝶猫图》',11:'杭州半山泥猫',12:'无锡惠山蚕猫',plate:'西汉　狸猫纹漆食盘',kitten:'南宋　李迪《狸奴小影》',full:'李迪画猫与嘉庆御题',left:'桃花坞《黄猫衔鼠》',right:'桃花坞《逼鼠蚕猫》'};
+const refs=['长卷里的建筑、猫与蝶为叙事插画。史料图像可点开查看。','王子恒《中国古代猫题材艺术的实证与文化流变》','惠山蚕猫实物图，见论文第三章第三节。《广蚕桑说辑补》记泥猫吓鼠之法。','','《诗经·大雅·韩奕》《礼记·郊特牲》。前者用于辨称谓，后者说明蜡祭报功之义。','马王堆汉墓出土狸猫纹漆食盘。盘中题字与纹样可直接观察，护粮寓意为本文推论。','唐段成式《酉阳杂俎》。瞳孔变化为交互示意，不能据此测定时辰。','','黄庭坚《乞猫》、陆游《赠猫三首》其二。','李迪《狸奴小影》、宋人《蜀葵游猫图》。可在第三章对看完整册页。','论文第二章所引两件陶瓷。杨万里诗中的猫枕不能直接认定为图中实物。','陆游《十一月四日风雨大作二首》。雨夜为诗意插画。','','刘若愚《酌中志》所记晚明宫俗与明宣宗绘画时代有别。','明宣宗《花下狸奴图》、朱耷《猫石图》局部。遗民自况属于结合生平的解释。','黄汉《猫苑》、虚谷《蝶猫图》。七门解说为概述。','李迪《狸奴小影》册页，画款与嘉庆题诗分属两个年代。','《广蚕桑说辑补》及论文所列半山、惠山泥塑。','桃花坞门画《黄猫衔鼠》《逼鼠蚕猫》，对读惠山蚕猫。','《礼记·郊特牲》与明清蚕书、江南泥猫习俗对读。','漆盘、猫枕、蚕猫分别对应论文三章。'];
+const at=(x,y,w,h)=>'position:absolute;left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%;',img=k=>'<img draggable="false" alt="" src="'+assets[k]+'">',bg=k=>img(k).replace('<img','<img class="full"'),art=(k,x,y,w,h,label='',fill=false)=>'<button data-art="'+k+'" class="art '+(fill?'fill':'')+'" style="'+at(x,y,w,h)+'" title="放大 · '+names[k]+'">'+img(k)+'</button>'+(label?'<figcaption style="'+at(x,y+h,w,6)+';text-align:center">'+label+'</figcaption>':''),act=(s,id='switcher')=>'<button class="act" id="'+id+'">'+s+'</button>',quote=(s,b)=>'<p class="quote brush">'+s+'</p><small>'+b+'</small>',copy=(s,right=false)=>'<div class="copy '+(right?'right':'')+'">'+s+'</div>',fly=(x,y)=>'<button class="fly" id="fly" title="追蝶" style="left:'+x+'%;top:'+y+'%"><svg viewBox="0 0 100 80" fill="#ffdc85" stroke="#612a23" stroke-width="1"><g id="wing"><path d="M49 43Q-8 -25 4 22T32 46Q5 56 25 72Q43 81 49 43Z"/><path d="M44 42L9 14M42 44L15 32M40 51L25 66" fill="none"/></g><use href="#wing" transform="translate(100 0) scale(-1 1)"/><path d="M50 60V34L43 23M50 34L60 20" stroke-width="2" fill="none"/></svg></button>';
+const groups=['礼俗之源：先秦至汉唐打下农耕奠基','雅俗之境：两宋猫艺术的多元高峰','符号之变：明清意蕴转向与民俗定型'];
+function scene(n){
+let k='<div class="kicker">'+(titles[n]||'')+'</div>',top=s=>'<div class="ab top">'+k+'<h2>'+s+'</h2></div>',s='',c='',style='',dark=(col='#112d32')=>{c='light';style='--paper:'+col};
+switch(n){
+case 1:c='cover light';s=bg('hero')+'<div class="ab name"><h1>狸奴行记</h1><p>中国古代猫题材艺术的实证与文化流变</p><div class="by">王子恒　　论文答辩</div></div>'+fly(45,16)+'<button class="ab enter" data-go="2">循蝶入卷 <i></i></button>';break;
+case 2:s=art(12,52,4,43,84,'无锡惠山蚕猫　·　点图细看')+copy('<div class="kicker">引言　从蚕室里的一只泥猫说起</div><h2>泥猫捉不到老鼠，<br>蚕农为何还要请它回家？</h2>'+quote('“此可暂持，久则不灵。”','《广蚕桑说辑补》')+'<p>蚕书已经指出泥猫吓鼠的局限。要理解它为何仍受欢迎，我把文献记载、造型细节和使用场合放在一起考察。</p>');break;
+case 0:s=bg('map')+houses.map((a,i)=>'<button class="house '+(done>>i&1?'done':'')+'" data-go="'+start[i]+'" style="left:'+ [0,26.5,70.4][i]+'%;width:'+ [26.5,43.9,29.6][i]+'%"><span><b>'+chap[i]+'</b><small>'+eras[i]+'　·　'+a+'</small></span>'+(done>>i&1?img(['disc','pillow',12][i]):'')+'</button>').join('')+'<div class="petals">'+Array.from({length:17},(_,i)=>'<i style="left:'+i*6+'%;top:-4%;animation-delay:-'+i*.83+'s"></i>').join('')+'</div>';break;
+case 4:s=bg('field')+copy(k+'<h2>田鼠与一场岁末的祭礼</h2><div id="lines"></div>'+act('对读《诗经》 ⇄'),true);break;
+case 5:dark('#162d2b');s=art('disc',2,6,49,87)+copy(k+'<h2>一只狸猫，游入席间</h2>'+quote('君幸食','马王堆汉墓　狸猫纹漆食盘')+'<p>“君幸食”请人用餐。细长的猫尾接入云纹，将伏在盘心的身体带动起来。</p><p>食器与捕鼠之兽相遇，让人联想到护粮安食。纹样支持这种联想，匠人的本意仍待考证。</p>'+act('移到盘上细看　·　点击查看全图　＋','raw'),true);break;
+case 6:dark('#26334b');s=copy(k+'<h2>古书里的“猫”是哪种猫？</h2><p>古名和纹样很难确定物种。论文从称谓沿用看家猫的接纳，到晚唐，记录已细到猫的日常习性。</p>'+quote('猫，目睛暮圆，及午竖敛如线。','段成式《酉阳杂俎》')+'<p id="hour">正午　瞳孔收窄</p><input aria-label="日光变化" id="day" type="range" value="0">')+'<svg style="'+at(52,10,46,79)+'" viewBox="0 0 500 500"><defs><radialGradient id="iris"><stop stop-color="#eff1a1"/><stop offset=".71" stop-color="#daa447"/><stop offset="1" stop-color="#c44c28"/></radialGradient></defs><circle cx="250" cy="250" r="235" fill="#df542f"/><path fill="#101c29" d="M96 350L76 76L214 166Q250 153 286 166L421 76L404 350Q250 535 96 350"/>'+[175,325].map(x=>'<g transform="translate('+x+' 268)"><ellipse rx="62" ry="54" fill="url(#iris)"/><ellipse class="pupil" rx="5" ry="52" fill="#10141b"/><circle cx="17" cy="-25" r="8" fill="white"/></g>').join('')+'<path d="M232 341h36l-18 18Z" fill="#ff8060"/>'+[0,1,2,3].map(i=>'<path d="M202 '+(339+i*7)+'Q110 345 14 '+(308+i*30)+'M298 '+(339+i*7)+'Q390 345 486 '+(308+i*30)+'" stroke="#f9d795" fill="none"/>').join('')+'</svg>';break;
+case 8:s=bg('fish')+copy(k+'<h2>从迎猫到聘猫</h2><div id="lines"></div>'+act('换一份聘礼　⇄'));break;
+case 9:dark('#3e2827');s=top('画院写生　目光先于脚步')+art('kitten',5,24,43,59,'李迪《狸奴小影》　前爪微屈，目光投向画外')+art(4,51,24,43,59,'《蜀葵游猫图》　仰首与嬉戏，同在花下');break;
+case 10:s=top('民窑造物　伏猫的脊背成了枕面')+art('pillow',5,25,50,46,'白釉褐彩猫形枕　·　背部微凹')+art('ceramic',60,21,31,50,'磁州窑白釉黑彩瓷猫　·　颈上有项圈')+'<p style="'+at(6,81,89,10)+'">杨万里写“猫枕桃笙苦竹床”。画家留住猫将动的一刻，工匠则让人枕着它安睡。</p>';break;
+case 11:dark();s=bg('night')+'<div style="'+at(53,0,44,52)+'overflow:hidden;pointer-events:none">'+Array.from({length:70},(_,i)=>'<i class="drip" style="left:'+i*1.43+'%;animation-delay:-'+i*.131+'s"></i>').join('')+'</div>'+copy(k+'<h2>雨夜，一个“与”字</h2><div id="lines"></div>'+act('读同题另一首　⇄'));break;
+case 13:dark('#401e27');s=top('宫廷养猫，何以寄托子嗣之愿？')+'<div id="roll" style="'+at(0,24,100,43)+'overflow:hidden;cursor:grab;touch-action:none"><img draggable="false" style="height:100%" src="'+assets[8]+'"></div><div style="'+at(6,69,88,23)+'"><input id="scroll" type="range" value="0" aria-label="展卷"><small>左右拖读　明宣宗《五狸奴图》</small><p>刘若愚《酌中志》记宫中养猫，“藉此感动生机，广允绪耳”。晚明宫俗可供参照，<br>却不足以断言明宣宗作画的初衷。</p></div>';break;
+case 14:s=top('花下双猫与石上一猫')+art("pair",4,23,43,58,'明宣宗《花下狸奴图》　花木环抱，双猫相依')+art(9,51,23,44,58,'朱耷《猫石图》局部　闭目独踞，身与石接')+'<p style="'+at(7,88,86,8)+'text-align:center">结合朱耷的遗民身份，我把孤石与猫的相似轮廓，读作画家的自况。</p>';break;
+case 15:dark('#142e35');s=art(10,55,4,37,82,'清　虚谷《蝶猫图》')+copy(k+'<h2>书里分七门，画里藏两字</h2><p>黄汉编《猫苑》，把散见于古书的猫事分门整理。画家则借一个读音，把祝愿藏进花鸟画。</p><div id="seven">'+['种类','形象','毛色','灵异','名物','故事','品藻'].map((a,i)=>'<button data-cat="'+i+'">'+a+'</button>').join('')+'</div><p id="catnote"></p>'+act('唤回开场的蝴蝶　→'))+fly(47,12);break;
+case 16:dark('#1c272f');s=top('一幅宋画，两次观看')+'<div style="'+at(5,23,58,59)+'"><button data-art="full" class="art full" style="pointer-events:auto;width:100%;height:100%">'+img('full')+'</button><div id="veil" style="'+at(0,0,50,100)+'background:#1c272f;border-right:2px solid #d79560;pointer-events:none"></div><input id="read" aria-label="揭开题跋" type="range" value="0"></div><div style="'+at(67,28,29,58)+'"><h3>1174　李迪画猫</h3><p>看右侧幼猫的前爪与目光。</p><br><h3>1814　嘉庆题诗</h3><p id="finding">向右拖动图下滑杆，读六百四十年后的题诗。</p></div>';break;
+case 17:s=copy(k+'<h2>明知“久则不灵”，<br>为何还要塑得这样威猛？</h2>'+quote('置蚕室中吓鼠，此可暂持，久则不灵。','《广蚕桑说辑补》')+'<p id="mud"></p>'+act('对看另一地的泥猫　⇄'))+'<div id="mudpic"></div>';break;
+case 18:dark('#173331');s=copy(k+'<h2>从等待扑鼠，到已经衔鼠</h2><p>桃花坞门画让人看见捕鼠的结果。推开门，回到蚕室，泥猫的竖眉与圆眼把动作留在扑出之前。</p><p>门画与泥塑用不同的时间点，表达同一份护蚕的心愿。</p>'+act('推开门画　→')+'　'+act('左画 ＋','print1')+'　'+act('右画 ＋','print2'))+art(12,56,27,35,45)+'<div id="gate" style="'+at(50,26,47,47)+'display:flex">'+['left','right'].map((a,i)=>'<button style="width:50%;height:100%;transform-origin:'+(i?'right':'left')+'">'+img(a)+'</button>').join('')+'</div>';break;
+case 19:dark('#222939');s=top('岁末谢谷，清明祈蚕')+['岁末迎猫','清明请猫'].map((a,i)=>'<div style="'+at(6+i*51,24,37,58)+'"><div style="height:18cqw;overflow:hidden"><img style="width:300%;height:100%;transform:translateX('+(i? -66.666:0)+'%);object-fit:cover;object-position:'+(i?'right':'left')+' center" src="'+assets.trip+'"></div><h3>'+a+'</h3><p>'+(i?'把泥猫请进蚕室，祈盼将来的蚕收。':'为猫食田鼠而报功，酬谢已守住的收成。')+'</p></div>').join('')+'<button id="rub" style="position:absolute;left:46%;top:38%">合印</button><p id="limit" style="'+at(5,82,90,11)+'text-align:center">两种习俗都回应鼠害。功能相通，仍不足以证明习俗直接相传。</p>';break;
+case 20:dark('#a32d1d');s=bg('end')+'<div style="'+at(6,8,88,71)+'text-align:center"><h2>从酬谢一季收成，到盼望下一季平安</h2><p>捕鼠的功劳、相伴的情分、祈年的心愿，在一只猫身上层层相叠。</p>'+['disc','pillow',12].map((a,i)=>art(a,10+i*30,32,19,31,items[i])).join('')+'<p style="'+at(0,83,100,12)+'">王子恒　敬请各位老师批评指正</p></div>'+fly(81,19);break;
+}
+stage.innerHTML='<section data-p="'+n+'" class="'+c+'" style="'+style+'">'+s+(n===1?'':'<button class="next" id="step">'+(n===20?'回望长卷':n===0?(done===7?'合卷':'进入'+houses[first()]):end.includes(n)?'收物归卷':'继续')+'　→</button>')+'</section>';
+$('home').className=c.includes('light')?'pale':'';$('home').hidden=n<2;can.hidden=n!==0;
+if(!n){$('hint').hidden=false;$('hint').textContent=done===7?'三物已齐　·　点击合卷':done?'点建筑继续，或重访已读章节':'移动鼠标引猫上檐　·　点击建筑入内';clearTimeout(ht);ht=setTimeout(()=>$('hint').hidden=true,3600)}else $('hint').hidden=true;
+if($('step'))$('step').onclick=forward;
+let i=0,sw=$('switcher'),toggle=f=>{f(0);sw.onclick=()=>f(i^=1)};
+if($('lines'))toggle(j=>{$('lines').innerHTML=quote(...({
+4:[['古之君子，使之必报之。<br>迎猫，为其食田鼠也。','《礼记·郊特牲》'],['有熊有罴，有猫有虎。','《诗经·大雅·韩奕》']],
+8:[['买鱼穿柳聘衔蝉。','黄庭坚《乞猫》'],['裹盐迎得小狸奴，<br>尽护山房万卷书。','陆游《赠猫三首》其二']],
+11:[['溪柴火软蛮毡暖，<br>我与狸奴不出门。','陆游《十一月四日风雨大作》其一'],['僵卧孤村不自哀，<br>尚思为国戍轮台。','陆游《十一月四日风雨大作》其二']]
+})[n][j])+'<p>'+({4:['人受益于猫食田鼠，便以岁末蜡祭酬功。捕鼠由此进入“使之必报”的伦理关系。','这里的猫与猛兽并列。它留下古名，《礼记》又告诉我们，人为何迎猫。'],8:['买鱼作礼，柳条穿鱼。“聘”字把捕鼠能手写成了郑重相请的客人。','礼物换成盐，守护的也从田谷变成藏书。古礼中的敬意，进入宋人的家庭生活。'],11:['护书时，人看重猫做了什么。雨夜里，诗人只写它和自己待在一起。','同一夜仍有家国之忧。回读那个“与”字，片刻安宁便有了分量。']})[n][j]+'</p>'});
+if(n===5){$('raw').onclick=()=>view('plate');let btn=stage.querySelector('.art'),lens=document.createElement('div');lens.id='lens';lens.hidden=true;stage.firstChild.append(lens);lens.style.backgroundImage='url('+assets.plate+')';btn.onpointerleave=()=>lens.hidden=true;btn.onpointermove=e=>{let b=board.getBoundingClientRect(),r=btn.firstChild.getBoundingClientRect(),w=r.width,h=w*2459/2625,x=e.clientX-r.left,y=e.clientY-r.top-(r.height-h)/2;lens.hidden=false;lens.style.left=e.clientX-b.left+'px';lens.style.top=e.clientY-b.top+'px';lens.style.backgroundSize=w*2.4+'px auto';lens.style.backgroundPosition=(lens.clientWidth/2-x*2.4)+'px '+(lens.clientHeight/2-y*2.4)+'px'}}
+if(n===6)$('day').oninput=e=>{let t=e.target.value/100;document.querySelectorAll('.pupil').forEach(p=>p.setAttribute('rx',5+46*t));$('hour').textContent=t<.3?'正午　瞳孔收窄':t<.8?'日斜　瞳孔逐渐舒展':'入暮　瞳孔圆了'};
+if(n===13){let r=$('roll'),b=$('scroll'),a;b.oninput=()=>r.scrollLeft=(r.scrollWidth-r.clientWidth)*b.value/100;r.onpointerdown=e=>{a=e.clientX+r.scrollLeft;r.setPointerCapture(e.pointerId)};r.onpointermove=e=>{if(r.hasPointerCapture(e.pointerId)){r.scrollLeft=a-e.clientX;b.value=r.scrollLeft/(r.scrollWidth-r.clientWidth)*100}}}
+if(n===15){let list=[...$('seven').children];list.forEach((a,j)=>a.onclick=()=>{list.forEach(b=>b.classList.toggle('on',b===a));$('catnote').textContent=['辨认古书中不同的猫类。','观察身形与五官。','依毛色和斑纹辨猫。','辑录关于猫的奇闻。','追溯称谓与名物。','搜集人与猫的旧事。','品评猫的姿态与性情。'][j]});list[0].click();$('fly').onclick=sw.onclick=()=>{$('fly').style.left='37%';$('fly').style.top='76%';$('catnote').innerHTML='<strong>猫蝶　谐音　耄耋</strong>　借画祝人长寿。';sw.textContent='再看《蝶猫图》 ＋';sw.onclick=()=>view(10)}}
+if(n===16)$('read').oninput=e=>{let t=e.target.value;$('veil').style.width=(100-t)/2+'%';$('finding').innerHTML=t>38?'“捕鼠功常著，迎猫礼夙循。”<br><br>清人仍能读出迎猫古礼。这是后世的理解，不能倒推宋人的画意。':'向右拖动图下滑杆，读六百四十年后的题诗。'};
+if(n===17)toggle(j=>{$('mudpic').innerHTML=art(12-j,54,10,39,73,names[12-j]);$('mud').textContent=j?'杭州半山，清明庙会上请回双面泥猫。迎猫的时间与地点，让护蚕成为一季的盼望。':'无锡惠山，匠人把眉毛立起来，眼睛瞪圆，再插上胡须。泥猫留住了真猫扑鼠前的威势。'});
+if(n===18){$('gate').onclick=sw.onclick=()=>{let on=$('gate').classList.toggle('open');$('gate').style.pointerEvents=on?'none':'';sw.textContent=on?'合上门画　←':'推开门画　→'};$('print1').onclick=()=>view('left');$('print2').onclick=()=>view('right')}
+if(n===19)$('rub').onclick=()=>{$('rub').classList.add('used');$('rub').textContent='相应';$('limit').textContent='相通的是护佑生计的愿望。要证明习俗直接相传，还需地方志与历代蚕书接续年代。'};
+if(n===1)$('fly').onclick=()=>go(2);if(n===20)$('fly').onclick=()=>go(1);
+}
+const first=()=>start.findIndex((_,i)=>!(done>>i&1)),snap=()=>[page,X,level,chapter];
+function show([n,x,l,c]){panel.hidden=viewer.hidden=true;chapter=c;page=n;if(!n)park(x,l);scene(n);$('prev').disabled=!back.length;board.classList.remove('live');if(sound)tone();if(noise)noise.gain.value=n===11&&sound?.035:0}
+function go(n){if(n===page)return;back.push(snap());future.length=0;let c=start.findIndex((a,i)=>n>=a&&n<=end[i]);if(c<0)c=n<=2&&n!==0?-1:chapter;show([n,entrances[c]||133,-1,c])}
+function previous(){if(closeLayer())return;if(back.length){future.push(snap());show(back.pop())}}
+function forward(){if(closeLayer())return;if(future.length){back.push(snap());show(future.pop());return}if(end.includes(page))done|=1<<chapter;go(page===0?done===7?20:start[first()]:page===2||page===20||end.includes(page)?0:page+1)}
+function closeLayer(){if(!viewer.hidden){viewer.hidden=true;return true}if(!panel.hidden){panel.hidden=true;return true}return false}
+function menu(t){let m=page||(!done?3:done===1?7:done===3?12:3),d=$('drawer');panel.hidden=false;d.innerHTML=t===0?'<h2>狸奴行记</h2><p>← 后退　→ 前进　M 长卷　F 全屏　P 讲稿<br>点作品放大，滚轮缩放，拖移细看，Esc 关闭。</p>'+[1,2,0,...start,19,20].map(a=>start.includes(a)?'<div class="group">'+groups[start.indexOf(a)]+'</div>'+Array.from({length:Math.min(end[start.indexOf(a)],18)-a+1},(_,j)=>'<button class="jump" data-go="'+(a+j)+'">'+(titles[a+j]===titles[a+j-1]?'　　　'+notes[a+j-1][0]:titles[a+j])+'</button>').join(''):'<button class="jump" data-go="'+a+'">'+(a?notes[a-1][0]:'三境长卷')+'</button>').join(''):t===1?'<h2>图文依据</h2><p>'+refs[page]+'</p><p>答辩依据为王子恒《中国古代猫题材艺术的实证与文化流变》。场景插画仅作导览。</p>':'<h2>'+notes[m-1][0]+'</h2><div class="group">建议 '+notes[m-1][1]+' 秒</div><p>'+(!page&&![0,1,3].includes(done)?'回到长卷。结合已经收集的物件，转入下一处，或合卷总结。':notes[m-1][2])+'</p>';d.scrollTop=0}
+let dx=0,dy=0;const pic=$('plate'),box=$('zoomBox');function transform(){pic.style.transform='translate('+dx+'px,'+dy+'px) scale('+zoom+')';pic.style.cursor=zoom>1?'grab':'zoom-in'}
+function view(a){a=({disc:"plate",pillow:5,ceramic:6})[a]||a;if(a==="pair")a=7;pic.src=assets[a];$('caption').textContent=(names[a]||a)+'　　点击或滚轮缩放 · 拖动细看';viewer.hidden=false;zoom=1;dx=dy=0;transform()}
+function scaleBy(e,z){let r=box.getBoundingClientRect(),q=z/zoom;dx=clamp(dx*q+(1-q)*(e.clientX-r.left-r.width/2),-r.width*(z-1)/2,r.width*(z-1)/2);dy=clamp(dy*q+(1-q)*(e.clientY-r.top-r.height/2),-r.height*(z-1)/2,r.height*(z-1)/2);zoom=z;transform()}
+box.onwheel=e=>{e.preventDefault();scaleBy(e,clamp(zoom*Math.exp(-e.deltaY*.002),1,7))};box.onpointerdown=e=>{drag=[e.clientX,e.clientY,dx,dy];box.setPointerCapture(e.pointerId)};box.onpointermove=e=>{if(drag&&zoom>1){dx=drag[2]+e.clientX-drag[0];dy=drag[3]+e.clientY-drag[1];scaleBy(e,zoom)}};box.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<5)scaleBy(e,zoom===1?2.5:1);drag=null};box.onpointercancel=()=>drag=null;
+function tone(){if(!audio){audio=new AudioContext();noise=audio.createGain();noise.gain.value=0;let b=audio.createBuffer(1,44100,44100),d=b.getChannelData(0);for(let j=0;j<d.length;j++)d[j]=Math.random()*2-1;let src=audio.createBufferSource();src.buffer=b;src.loop=true;src.connect(noise).connect(audio.destination);src.start()}let o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime;o.frequency.value=[293.66,329.63,440,493.88,587.33][page%5];g.gain.setValueAtTime(.05,t);g.gain.exponentialRampToValueAtTime(.00001,t+1.6);o.connect(g).connect(audio.destination);o.start();o.stop(t+1.7)}
+$('music').onclick=()=>{sound=!sound;if(sound)tone();if(noise)noise.gain.value=sound&&page===11?.035:0;$('music').textContent=sound?'静音':'开声音'};
+$('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():board.requestFullscreen().catch(()=>{});$('prev').onclick=previous;$('next').onclick=forward;$('catmenu').onclick=()=>menu(0);$('refs').onclick=()=>menu(1);$('speech').onclick=()=>menu(2);$('home').firstChild.src=assets.cat;$('home').onclick=$('index').onclick=()=>go(0);
+board.addEventListener('click',e=>{let el=e.target,b=el.closest('button');if(el===viewer||el===panel||b?.classList.contains('x'))closeLayer();else if(b?.dataset.go!=null){closeLayer();go(+b.dataset.go)}else if(b?.dataset.art)view(b.dataset.art);else if(!b&&stage.contains(el)&&!el.closest('input,#roll')&&page)forward()});
+board.onpointermove=e=>{let r=board.getBoundingClientRect();if(e.clientY>r.bottom-r.height*.14){board.classList.add('live');clearTimeout(timer);timer=setTimeout(()=>board.classList.remove('live'),2300)}if(page===1&&$('fly')){$('fly').style.left=39+(e.clientX-r.left)/r.width*14+'%';$('fly').style.top=9+(e.clientY-r.top)/r.height*14+'%'}if(!page&&panel.hidden&&viewer.hidden&&performance.now()>ignore&&!e.target.closest('#hud')){goal=clamp((e.clientX-r.left)*1280/r.width,84,1196);aimY=(e.clientY-r.top)*720/r.height}};
+document.onkeydown=e=>{if(e.ctrlKey||e.altKey||e.metaKey)return;let a=e.key.toLowerCase();if(a==='escape'){if(!closeLayer()&&page>2)go(0);return}if(!viewer.hidden||!panel.hidden){if(['arrowleft','backspace','p'].includes(a))closeLayer();return}let f=({arrowright:forward,arrowdown:forward,' ':forward,pagedown:forward,arrowleft:previous,arrowup:previous,backspace:previous,pageup:previous,m:()=>go(0),p:()=>menu(2),f:()=>$('fs').click(),home:()=>go(1),end:()=>go(20)})[a];if(f){e.preventDefault();if(!e.repeat)f()}};
+show([1,133,-1,-1]);</script></html>
